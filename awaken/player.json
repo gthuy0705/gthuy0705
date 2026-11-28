@@ -51,6 +51,13 @@
   "events": [
     {
       "kind": "achievement",
+      "subject": "quest-hunter",
+      "from": "0",
+      "to": "1",
+      "at": "2026-11-28T22:45:58.949Z"
+    },
+    {
+      "kind": "achievement",
       "subject": "weekend-warrior",
       "from": "1",
       "to": "2",
@@ -93,12 +100,12 @@
     {
       "id": "night-owl",
       "tier": 0,
-      "value": 11
+      "value": 12
     },
     {
       "id": "early-bird",
       "tier": 0,
-      "value": 4
+      "value": 5
     },
     {
       "id": "weekend-warrior",
@@ -158,7 +165,7 @@
     {
       "id": "diligent",
       "tier": 1,
-      "value": 145
+      "value": 139
     },
     {
       "id": "daily-grinder",
@@ -172,8 +179,8 @@
     },
     {
       "id": "quest-hunter",
-      "tier": 0,
-      "value": 49
+      "tier": 1,
+      "value": 51
     },
     {
       "id": "boss-slayer",
@@ -193,6 +200,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-11-28",
+        "cleared": 2,
+        "total": 3
+      },
       {
         "date": "2026-11-27",
         "cleared": 2,
@@ -402,7 +414,7 @@
     "perfectDays": 7,
     "run": 0,
     "bestRun": 2,
-    "questsDone": 49,
+    "questsDone": 51,
     "bosses": [
       "2026-11-23",
       "2026-11-16",
@@ -419,5 +431,5 @@
       "issue"
     ]
   },
-  "syncedAt": "2026-11-28T00:31:37.295Z"
+  "syncedAt": "2026-11-28T22:45:58.949Z"
 }
