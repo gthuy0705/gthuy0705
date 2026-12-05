@@ -48,15 +48,7 @@
       "percentile": 0.7154979269401185
     }
   ],
-  "events": [
-    {
-      "kind": "achievement",
-      "subject": "quest-hunter",
-      "from": "0",
-      "to": "1",
-      "at": "2026-11-28T22:45:58.949Z"
-    }
-  ],
+  "events": [],
   "achievements": [
     {
       "id": "pull-shark",
@@ -151,7 +143,7 @@
     {
       "id": "diligent",
       "tier": 1,
-      "value": 140
+      "value": 134
     },
     {
       "id": "daily-grinder",
@@ -186,6 +178,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-05",
+        "cleared": 0,
+        "total": 3
+      },
       {
         "date": "2026-12-04",
         "cleared": 0,
@@ -442,5 +439,5 @@
       "issue"
     ]
   },
-  "syncedAt": "2026-12-04T23:52:56.160Z"
+  "syncedAt": "2026-12-05T23:13:05.195Z"
 }
