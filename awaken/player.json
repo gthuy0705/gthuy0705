@@ -2,7 +2,7 @@
   "login": "gthuy0705",
   "level": 6,
   "overall": "B",
-  "overallPercentile": 0.7939426649743351,
+  "overallPercentile": 0.7886732728520636,
   "layout": "default",
   "class": {
     "name": "Blade Master",
@@ -31,9 +31,9 @@
     },
     {
       "code": "VIT",
-      "value": 4,
-      "rank": "C",
-      "percentile": 0.6331483952649493
+      "value": 3,
+      "rank": "D",
+      "percentile": 0.507696117492914
     },
     {
       "code": "LUK",
@@ -48,7 +48,15 @@
       "percentile": 0.7154979269401185
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "kind": "stat",
+      "subject": "VIT",
+      "from": "C",
+      "to": "D",
+      "at": "2026-12-06T23:19:04.921Z"
+    }
+  ],
   "achievements": [
     {
       "id": "pull-shark",
@@ -178,6 +186,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-06",
+        "cleared": 0,
+        "total": 3
+      },
       {
         "date": "2026-12-05",
         "cleared": 0,
@@ -439,5 +452,5 @@
       "issue"
     ]
   },
-  "syncedAt": "2026-12-05T23:13:05.195Z"
+  "syncedAt": "2026-12-06T23:19:04.921Z"
 }
