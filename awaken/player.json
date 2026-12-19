@@ -72,8 +72,8 @@
     },
     {
       "id": "unbroken",
-      "tier": 1,
-      "value": 8
+      "tier": 0,
+      "value": 6
     },
     {
       "id": "night-owl",
@@ -88,7 +88,7 @@
     {
       "id": "weekend-warrior",
       "tier": 1,
-      "value": 28
+      "value": 27
     },
     {
       "id": "gate-opener",
@@ -143,7 +143,7 @@
     {
       "id": "diligent",
       "tier": 1,
-      "value": 128
+      "value": 123
     },
     {
       "id": "daily-grinder",
@@ -178,6 +178,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-19",
+        "cleared": 0,
+        "total": 3
+      },
       {
         "date": "2026-12-18",
         "cleared": 0,
@@ -472,11 +477,6 @@
         "date": "2026-10-20",
         "cleared": 3,
         "total": 3
-      },
-      {
-        "date": "2026-10-19",
-        "cleared": 2,
-        "total": 3
       }
     ],
     "perfectDays": 7,
@@ -499,5 +499,5 @@
       "issue"
     ]
   },
-  "syncedAt": "2026-12-18T21:07:34.948Z"
+  "syncedAt": "2026-12-19T20:14:08.506Z"
 }
