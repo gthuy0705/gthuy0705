@@ -48,29 +48,7 @@
       "percentile": 0.7154979269401185
     }
   ],
-  "events": [
-    {
-      "kind": "stat",
-      "subject": "VIT",
-      "from": "D",
-      "to": "C",
-      "at": "2026-12-21T23:33:12.280Z"
-    },
-    {
-      "kind": "achievement",
-      "subject": "raider",
-      "from": "1",
-      "to": "2",
-      "at": "2026-12-21T23:33:12.280Z"
-    },
-    {
-      "kind": "achievement",
-      "subject": "collector",
-      "from": "1",
-      "to": "2",
-      "at": "2026-12-21T23:33:12.280Z"
-    }
-  ],
+  "events": [],
   "achievements": [
     {
       "id": "pull-shark",
@@ -200,6 +178,11 @@
   ],
   "quests": {
     "days": [
+      {
+        "date": "2026-12-28",
+        "cleared": 0,
+        "total": 3
+      },
       {
         "date": "2026-12-27",
         "cleared": 0,
@@ -494,11 +477,6 @@
         "date": "2026-10-29",
         "cleared": 3,
         "total": 3
-      },
-      {
-        "date": "2026-10-28",
-        "cleared": 3,
-        "total": 3
       }
     ],
     "perfectDays": 7,
@@ -522,5 +500,5 @@
       "commit"
     ]
   },
-  "syncedAt": "2026-12-27T21:26:15.274Z"
+  "syncedAt": "2026-12-29T01:04:12.127Z"
 }
